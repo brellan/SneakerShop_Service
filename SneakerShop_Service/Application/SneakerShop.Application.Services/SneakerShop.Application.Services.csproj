@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.1.4" />
+    <ProjectReference Include="..\SneakerShop.Application.Models\SneakerShop.Application.Models.csproj" />
+    <ProjectReference Include="..\..\ClassLibrary1\SneakerShop.Domain.Repositories.Abstractions.csproj" />
+  </ItemGroup>
+</Project>
