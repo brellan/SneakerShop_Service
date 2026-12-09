@@ -1,0 +1,70 @@
+@address = http://localhost:5024
+@brandId = 00000000-0000-0000-0000-000000000000
+@productId = 00000000-0000-0000-0000-000000000000
+@variantId = 00000000-0000-0000-0000-000000000000
+@userId = 00000000-0000-0000-0000-000000000000
+
+### Создать пользователя и скопировать id в userId
+POST {{address}}/api/users
+Content-Type: application/json
+
+{ "nickname": "DemoUser" }
+
+### Создать бренд и скопировать id в brandId
+POST {{address}}/api/brands
+Content-Type: application/json
+
+{
+  "name": "Running",
+  "logoUrl": "https://example.com/logo.jpg",
+  "description": "Running shoes"
+}
+
+### Создать товар и скопировать id в productId
+POST {{address}}/api/products
+Content-Type: application/json
+
+{
+  "brandId": "{{brandId}}",
+  "name": "Road Runner",
+  "description": "Running shoes",
+  "basePrice": 6990,
+  "currency": "RUB",
+  "mainImageUrl": "https://example.com/main.jpg"
+}
+
+### Создать вариант и скопировать id в variantId
+POST {{address}}/api/products/{{productId}}/variants
+Content-Type: application/json
+
+{
+  "size": 42.5,
+  "color": "Black",
+  "sku": "RUN-425",
+  "quantityInStock": 3,
+  "additionalImages": ["https://example.com/side.jpg"]
+}
+
+### Отфильтровать каталог
+GET {{address}}/api/products?brandId={{brandId}}&size=42.5&maxPrice=7000&currency=RUB
+
+### Прочитать карточку товара
+GET {{address}}/api/products/{{productId}}
+
+### Добавить две пары в корзину
+POST {{address}}/api/users/{{userId}}/cart/items
+Content-Type: application/json
+
+{ "variantId": "{{variantId}}", "quantity": 2 }
+
+### Прочитать корзину
+GET {{address}}/api/users/{{userId}}/cart
+
+### Добавить вариант в вишлист
+POST {{address}}/api/users/{{userId}}/wishlist/items
+Content-Type: application/json
+
+{ "variantId": "{{variantId}}" }
+
+### Прочитать вишлист
+GET {{address}}/api/users/{{userId}}/wishlist

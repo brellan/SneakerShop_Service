@@ -1,0 +1,108 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Domain", "Domain\SneakerShop.Domain\SneakerShop.Domain.csproj", "{A0E21EF8-6FF5-4547-AECB-58AB57C3058C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.ValueObject", "Domain\SneakerShop.ValueObject\SneakerShop.ValueObject.csproj", "{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DomainApp", "DomainApp\DomainApp.csproj", "{650C8A7F-A65D-406B-A376-3537F9A277AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Domain.Repositories.Abstractions", "ClassLibrary1\SneakerShop.Domain.Repositories.Abstractions.csproj", "{4237A8C6-D5D1-4145-9844-A331271D4D6A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D32A6653-4D67-44DA-B1B9-99B401610E08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Infrastructure.EntityFramework", "SneakerShop.Infrastructure.EntityFramework\SneakerShop.Infrastructure.EntityFramework.csproj", "{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{A4C4D8DD-5DD5-4DB8-9C7B-A330F23A0EB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.WebHost", "SneakerShop.WebHost\SneakerShop.WebHost.csproj", "{38CDCE80-0048-4806-85B2-C226618B960E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{A74F262E-BDE7-D5D2-89E9-785413424D0A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Application.Models", "Application\SneakerShop.Application.Models\SneakerShop.Application.Models.csproj", "{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Application.Services", "Application\SneakerShop.Application.Services\SneakerShop.Application.Services.csproj", "{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationApp", "ApplicationApp\ApplicationApp.csproj", "{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.WebHost.Tests", "SneakerShop.WebHost.Tests\SneakerShop.WebHost.Tests.csproj", "{A3FD2860-B56A-401B-8FEE-0FD34F3716CF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SneakerShop.Core.Tests", "SneakerShop.Core.Tests\SneakerShop.Core.Tests.csproj", "{CA870A28-09F1-405E-9901-A0F31CB1450F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0E21EF8-6FF5-4547-AECB-58AB57C3058C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0E21EF8-6FF5-4547-AECB-58AB57C3058C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0E21EF8-6FF5-4547-AECB-58AB57C3058C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0E21EF8-6FF5-4547-AECB-58AB57C3058C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{650C8A7F-A65D-406B-A376-3537F9A277AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{650C8A7F-A65D-406B-A376-3537F9A277AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{650C8A7F-A65D-406B-A376-3537F9A277AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{650C8A7F-A65D-406B-A376-3537F9A277AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4237A8C6-D5D1-4145-9844-A331271D4D6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4237A8C6-D5D1-4145-9844-A331271D4D6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4237A8C6-D5D1-4145-9844-A331271D4D6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4237A8C6-D5D1-4145-9844-A331271D4D6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38CDCE80-0048-4806-85B2-C226618B960E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38CDCE80-0048-4806-85B2-C226618B960E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38CDCE80-0048-4806-85B2-C226618B960E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38CDCE80-0048-4806-85B2-C226618B960E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3FD2860-B56A-401B-8FEE-0FD34F3716CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3FD2860-B56A-401B-8FEE-0FD34F3716CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3FD2860-B56A-401B-8FEE-0FD34F3716CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3FD2860-B56A-401B-8FEE-0FD34F3716CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA870A28-09F1-405E-9901-A0F31CB1450F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA870A28-09F1-405E-9901-A0F31CB1450F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA870A28-09F1-405E-9901-A0F31CB1450F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA870A28-09F1-405E-9901-A0F31CB1450F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A0E21EF8-6FF5-4547-AECB-58AB57C3058C} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{38AF0CAE-BCDA-4E94-A538-BEEA0DF57DB9} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{650C8A7F-A65D-406B-A376-3537F9A277AE} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{4237A8C6-D5D1-4145-9844-A331271D4D6A} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{42EBBB53-11FA-4458-8A0F-AAC7C7D695FE} = {D32A6653-4D67-44DA-B1B9-99B401610E08}
+		{38CDCE80-0048-4806-85B2-C226618B960E} = {A4C4D8DD-5DD5-4DB8-9C7B-A330F23A0EB9}
+		{CC7672D3-9D84-4E0D-88DC-1F087DE38FC6} = {A74F262E-BDE7-D5D2-89E9-785413424D0A}
+		{5C68EBD8-3F3B-4C89-9667-B17CE5DD55AF} = {A74F262E-BDE7-D5D2-89E9-785413424D0A}
+		{23235189-FE7C-4CEB-BF5E-FEB5CA33EF20} = {A74F262E-BDE7-D5D2-89E9-785413424D0A}
+		{A3FD2860-B56A-401B-8FEE-0FD34F3716CF} = {A4C4D8DD-5DD5-4DB8-9C7B-A330F23A0EB9}
+		{CA870A28-09F1-405E-9901-A0F31CB1450F} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C71D84E-9C4D-4D53-8CDA-E247BA21D39D}
+	EndGlobalSection
+EndGlobal
